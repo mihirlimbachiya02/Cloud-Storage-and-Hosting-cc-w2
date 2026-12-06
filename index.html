@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mihir | Cloud Internship Week 2</title>
+<style>
+:root{--ink:#14213d;--muted:#5c677d;--accent:#e85d04;--bg:#fdf8f3;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{padding:64px 24px 40px;text-align:center}
+header h1{margin:0 0 8px;font-size:clamp(2rem,5vw,3rem)}
+header p{margin:0;color:var(--muted);font-size:1.1rem}
+.badge{display:inline-block;margin-bottom:16px;padding:4px 14px;border-radius:999px;background:var(--accent);color:#fff;font-size:.85rem;font-weight:600}
+main{max-width:860px;margin:0 auto;padding:0 24px 64px;display:grid;gap:20px}
+.card{background:var(--card);border-radius:14px;padding:24px;box-shadow:0 2px 10px rgba(20,33,61,.08)}
+.card h2{margin-top:0;font-size:1.25rem;border-left:4px solid var(--accent);padding-left:12px}
+ul{padding-left:20px;margin:0}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <span class="badge">Cloud Internship &middot; Week 2</span>
+  <h1>Hello, I'm Mihir Limbachiya</h1>
+  <p>A full-stack developer learning cloud storage and hosting.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>What I learned this week</h2>
+    <ul>
+      <li>Object storage keeps data as objects (data, metadata and a unique key) in flat buckets.</li>
+      <li>Static hosting publishes HTML, CSS and JavaScript files on a global network with free HTTPS.</li>
+      <li>Cloud file sharing needs careful permissions: restricted by default, view-only when public.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>About this page</h2>
+    <p>This single page is a static site. It was deployed from a folder containing one <code>index.html</code> file, and it is served over HTTPS from a content delivery network.</p>
+  </section>
+  <section class="card">
+    <h2>Skills I am building</h2>
+    <ul>
+      <li>Cloud storage (Amazon S3, Google Cloud Storage, Google Drive)</li>
+      <li>Static website hosting (Netlify, Vercel, GitHub Pages)</li>
+      <li>Access control and secure sharing</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
