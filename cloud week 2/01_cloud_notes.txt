@@ -1,0 +1,4 @@
+Cloud Notes
+===========
+Cloud computing delivers IT resources on demand over the internet.
+Service models: IaaS, PaaS, SaaS.

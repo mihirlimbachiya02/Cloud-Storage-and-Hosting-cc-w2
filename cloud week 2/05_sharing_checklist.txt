@@ -1,0 +1,5 @@
+Sharing checklist
+1. Start Restricted.
+2. Share only what is needed.
+3. Prefer Viewer access.
+4. Review access regularly.

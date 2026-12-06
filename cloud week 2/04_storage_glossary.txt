@@ -1,0 +1,4 @@
+Object storage glossary
+Bucket: container for objects.
+Object: data + metadata + unique key.
+Key: the name used to find an object.
